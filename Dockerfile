@@ -1,4 +1,4 @@
-FROM rust:1.100-bookworm as builder
+FROM rust:1.101-bookworm as builder
 WORKDIR /usr/src/app
 
 COPY . .
